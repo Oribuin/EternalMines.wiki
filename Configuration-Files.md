@@ -22,7 +22,7 @@ The is the example configuration file for a mine in EternalMines.
 |---------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
 | `mine-settings`           | All options for the mines should be under here.                                                                                                      | `mine-settings:`       |
 | `id`                      | The technical id of the mine.                                                                                                                        | `id: example`          |
-| `reset-percentage`        | The percentage of blocks that need to be broken before the mine resets. (`reset-percentage: 20` would reset th e mine once 80% of blocks are broken) | `reset-percentage: 20` |
+| `reset-percentage`        | The percentage of blocks that need to be broken before the mine resets. (`reset-percentage: 20` would reset the mine once 80% of blocks are broken) | `reset-percentage: 20` |
 | `reset-delay`             | The delay in seconds before the mine resets.                                                                                                         | `reset-delay: 300`     |
 | `world`                   | The world the mine is in.                                                                                                                            | `world: world`         |
 | `spawn`                   | The spawn location of the mine.                                                                                                                      | `spawn:`               |  
