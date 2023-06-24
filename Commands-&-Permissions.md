@@ -19,22 +19,24 @@ ignored.
 
 ## Commands & Permissions
 
-| Command                                              | Description                              | Permission Node       |
-|------------------------------------------------------|------------------------------------------|-----------------------|
-| /mines                                               | Displays the base command for the plugin | eternalmines.use      |
-| /mines help                                          | Displays the help menu for the plugin    | eternalmines.help     |
-| /mines reload                                        | Reloads the plugin                       | eternalmines.reload   |
-| /mines create <name> <world> <spawn>                 | Creates a new prison mine                | eternalmines.create   |
-| /mines delete <mine>                                 | Deletes a prison mine                    | eternalmines.delete   |
-| /mines edit <mine> blocks                            | Opens the block editor for a mine        | eternalmines.edit     |
-| /mines edit <mine> blocks <remove> <block>           | Removes a block from a mine              | eternalmines.edit     |
-| /mines edit <mine> blocks <set> <block> <percentage> | Sets a block in a mine                   | eternalmines.edit     |
-| /mines edit <mine> percentage <new-percentage>       | Sets the reset percentage of a mine      | eternalmines.edit     |
-| /mines edit <mine> region <pos1> <pos2>              | Sets the region of a mine                | eternalmines.edit     |
-| /mines edit <mine> spawn <new-spawn>                 | Sets the spawn of a mine                 | eternalmines.edit     |
-| /mines list                                          | Lists all mines                          | eternalmines.list     |
-| /mines reset                                         | Forces a mine to reset                   | eternalmines.reset    |
-| /mines teleport <mine>                               | Teleports a player to a mine             | eternalmines.teleport |
+| Command                                          | Description                              | Permission Node       |
+|--------------------------------------------------|------------------------------------------|-----------------------|
+| /mines                                           | Displays the base command for the plugin | eternalmines.use      |
+| /mines help                                      | Displays the help menu for the plugin    | eternalmines.help     |
+| /mines blocks                                    | General command for editing mine blocks  | eternalmines.edit     |
+| /mines blocks <mine> clear                       | Clears all blocks in a mine              | eternalmines.edit     |
+| /mines blocks <mine> remove <material>           | Removes a block from a mine              | eternalmines.edit     |
+| /mines blocks <mine> set <material> <percentage> | Sets a block in a mine                   | eternalmines.edit     |
+| /mines reload                                    | Reloads the plugin                       | eternalmines.reload   |
+| /mines create <name> <world> <spawn>             | Creates a new prison mine                | eternalmines.create   |
+| /mines delete <mine>                             | Deletes a prison mine                    | eternalmines.delete   |
+| /mines edit <mine> delay <seconds>               | Sets the reset delay of a mine           | eternalmines.edit     |
+| /mines edit <mine> percentage <new-percentage>   | Sets the reset percentage of a mine      | eternalmines.edit     |
+| /mines edit <mine> region <pos1> <pos2>          | Sets the region of a mine                | eternalmines.edit     |
+| /mines edit <mine> spawn <new-spawn>             | Sets the spawn of a mine                 | eternalmines.edit     |
+| /mines list                                      | Lists all mines                          | eternalmines.list     |
+| /mines reset <mine>                              | Forces a mine to reset                   | eternalmines.reset    |
+| /mines teleport <mine>                           | Teleports a player to a mine             | eternalmines.teleport |
 
 ## PlaceholderAPI Placeholders
 
